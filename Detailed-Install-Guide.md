@@ -9,3 +9,6 @@
     - Create file system `sudo mkfs.ext4 /dev/sda1`
     - Create mount point `sudo mkdir /media/usb`
     - Mount the drive `sudo mount /dev/sda1 /media/usb -o umask=000`
+    - Get device partition UUID `sudo blkid`
+    - Edit fstab file `sudo nano /etc/fstab`
+    - Add value to file similar to following `PARTUUID=youridnumber /media/usb ext4 defaults,umask=000 0 0`
