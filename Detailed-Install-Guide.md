@@ -12,5 +12,4 @@
     - Mount the drive `sudo mount /dev/sda1 /media/usb`
     - Get device partition UUID `sudo blkid`
     - Edit fstab file `sudo nano /etc/fstab`
-    - Add value to file similar to following `PARTUUID=youridnumber /media/usb ext4 defaults,auto,users,rw,nofail 0 0`
-    - Reload systemctl as needed `sudo systemctl daemon-reload`
+    - Add value to file similar to following `PARTUUID=youridnumber /media/usb ext4 defaults,auto,users,rw,nofail 0 2`
